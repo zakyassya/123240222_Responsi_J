@@ -3,11 +3,14 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Interface.java to edit this template
  */
 package Model;
-
+import java.util.List;
 /**
  *
  * @author Lab Informatika
  */
 public interface KucingDaoInterface {
-    
+void insert (Kucing kucing);
+void update (Kucing kucing);
+void delete(String Nama_Pemilik);
+List <Kucing>getAllKucing();
 }
